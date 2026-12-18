@@ -1,0 +1,17 @@
+LUGARES SECRETOS - addon do Buzzacaro Menu para GTA VI (Xbox 1.0.2.1, Vodka + ViceHook)
+Teleporte para interiores escondidos do GTA VI e traga objetos raros para perto de você.
+
+PRECISA DE
+- GTA VI 1.0.2.1 no PC com Vodka
+- ViceHook (ViceHook.dll na pasta mods)
+- Buzzacaro Menu (Kerosene.asi na pasta mods): https://github.com/Buzzacar0/buzzacaro-menu
+
+INSTALAR
+1. Copie LugaresSecretos.asi para a pasta mods do jogo, ao lado do Kerosene.asi.
+2. Abra o jogo (ou aperte Insert com ele aberto). Menu: F4 > Addons.
+
+OPCIONAL (recomendado): rode baixar_ipls.bat e copie o ipls.txt para
+mods\Kerosene\addons\meumod.lugaressecretos\ipls.txt
+
+Teclas, opcoes e creditos: https://github.com/Buzzacar0/lugares-secretos
+Problemas: veja o ViceHook.log na pasta mods.
